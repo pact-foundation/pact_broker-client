@@ -17,7 +17,7 @@ group :development do
   # 4.0 demoted fiddle from a default gem to a bundled one, so Bundler only
   # sees it when it is declared.
   gem 'fiddle', platforms: :windows
-  gem 'webmock', '~> 3.0'
+  gem 'webmock', '~> 4.0'
   gem 'conventional-changelog', '~>1.3'
   gem 'pact-support', '~> 2.0'
   gem 'approvals', '0.1.7'
