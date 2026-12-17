@@ -1,4 +1,4 @@
-FROM ruby:4.0.10-alpine@sha256:28e16c8699fb5e9f955b94b3da2e866235e25e56652c66c0cd409625ed235278
+FROM ruby:4.0.10-alpine@sha256:579f688444f89d9cbe8614d14b07d30fa08b442a80558fe17d1a9e350966b525
 
 RUN apk add --no-cache -X http://dl-cdn.alpinelinux.org/alpine/edge/testing hub
 RUN apk add --update --no-cache git openssh bash
